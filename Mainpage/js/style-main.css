@@ -1,0 +1,131 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+nav{
+    height: 70px;
+    background-color:#fdcc04;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5rem;
+}
+
+.logo{
+    font-weight: bold;
+    font-style: italic;
+    padding-left: 50px;
+    font-size: 23px;
+    font-family: fantasy;
+   
+}
+
+nav a{
+    color: black;
+    padding: 1.5rem;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: white;
+}
+body{
+    background: #fdcc04;
+}
+
+.main-box{
+    justify-self: center;
+    width: 370px;
+    height: 420px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    }
+
+.main-box h1{
+    margin-top: 0rem;
+    padding-top: 3rem;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS';
+    justify-self: center;
+}
+
+form :where(input, select, button){
+width: 100%;
+border-color: #f4f4f42d;
+border-radius: 4px;
+}
+.amount{
+    margin-top: 2rem;
+    justify-self: center;
+}
+
+.amount p{
+    font-size: 20px;
+    font-family: 'Tahoma';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.amount input{
+    font-size: 15px;
+    margin-top: 1rem;
+    height: 30px;
+    font-size: 15px;
+}
+.droplist{
+    display: flex;
+    margin-top: 2rem;
+    border: none;
+    
+}
+.select-box{
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 25px;
+   
+}
+
+.from p{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.to p{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exchange-rate{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    font-size: 15px;
+}
+
+form button{
+   
+    margin-top: 1.5rem;
+    font-size: 18px;
+    padding: 5px;
+    border: none;
+    height: 40px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width:15rem;
+    margin-left: 4rem;
+}
+button:hover{
+    background: rgba(116, 112, 112, 0.31);
+    color: black;
+}

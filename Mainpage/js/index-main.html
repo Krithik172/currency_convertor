@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convert Currencies</title>
+    <link rel="stylesheet" href="style-main.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">CONVERT</div>
+      <div class="nav-items">
+        <a href="https://currencyapi.com/">Convertor API</a>
+        <a href="https://www.xe.com/currency/">View Currencies</a>
+      </div>
+    </nav>
+    <section>
+      <div class="main-box">
+        <!--enclosing all contents of the page in a box-->
+        <h1>Currency Convertor</h1>
+        <form action="#">
+          <div class="amount">
+            <p>Enter amount</p>
+            <input type="text" value="1" />
+          </div>
+          <div class="droplist">
+            <div class="from">
+              <p>From</p>
+              <div class="select-box">
+                <select></select>
+              </div>
+            </div>
+            <div class="to">
+              <p>To</p>
+              <div class="select-box">
+                <select></select>
+              </div>
+            </div>
+          </div>
+          <div class="exchange-rate">
+            <p>Click the below button to convert your currency.</p>
+          </div>
+          <button>Convert</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="countrylist.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
